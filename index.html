@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaasMason - Digital Consulting & Development Agency</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+</head>
+<body>
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">◆</span>
+                <span>SaasMason</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="cta-nav">Get a Quote</button>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <canvas id="particleCanvas"></canvas>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge">🚀 Trusted by 200+ Businesses</div>
+                <h1>
+                    <span class="reveal-text">Transform Your Business</span>
+                    <span class="reveal-text delay-1">With Expert</span>
+                    <span class="gradient-text reveal-text delay-2">IT Solutions</span>
+                </h1>
+                <p class="hero-subtitle reveal-text delay-3">
+                    Custom web applications, stunning websites, and comprehensive IT consulting services for modern businesses
+                </p>
+                <div class="hero-cta reveal-text delay-4">
+                    <button class="btn btn-primary btn-glow">
+                        <span>Get a Quote</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10h12m0 0l-6-6m6 6l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                    <button class="btn btn-glass">
+                        <span>View Portfolio</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 4v12m0 0l-4-4m4 4l4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="hero-stats reveal-text delay-5">
+                    <div class="stat-item">
+                        <strong class="counter" data-target="200">0</strong>
+                        <span>+ Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong class="counter" data-target="150">0</strong>
+                        <span>+ Clients</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong class="counter" data-target="10">0</strong>
+                        <span>+ Years</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <section id="services" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Services</span>
+                <h2>Comprehensive IT Services</h2>
+                <p>End-to-end solutions to power your digital transformation</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon gradient-1">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3>Web Application Development</h3>
+                    <p>Custom web apps built with React, Vue, and Angular to streamline your operations</p>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon gradient-2">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3>Website Design & Development</h3>
+                    <p>Beautiful, responsive websites that engage users and drive conversions</p>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon gradient-3">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>IT Consulting</h3>
+                    <p>Strategic technology guidance to optimize your IT infrastructure</p>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon gradient-4">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"/>
+                            <circle cx="20" cy="21" r="1"/>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/>
+                        </svg>
+                    </div>
+                    <h3>E-Commerce Solutions</h3>
+                    <p>Complete online stores with payment integration and inventory management</p>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon gradient-5">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                            <line x1="12" y1="18" x2="12.01" y2="18"/>
+                        </svg>
+                    </div>
+                    <h3>Mobile App Development</h3>
+                    <p>Native and cross-platform mobile applications for iOS and Android</p>
+                </div>
+                <div class="feature-card" data-tilt>
+                    <div class="feature-icon gradient-6">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+                        </svg>
+                    </div>
+                    <h3>Maintenance & Support</h3>
+                    <p>Ongoing technical support to keep your systems running smoothly</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="showcase">
+        <div class="container">
+            <div class="showcase-content">
+                <div class="showcase-text">
+                    <span class="section-badge">Our Process</span>
+                    <h2>From Concept to Launch</h2>
+                    <p>We handle every aspect of your project, from initial planning to deployment and beyond.</p>
+                    <ul class="feature-list">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M16.667 5L7.5 14.167 3.333 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Discovery & requirements analysis</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M16.667 5L7.5 14.167 3.333 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>UI/UX design and prototyping</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M16.667 5L7.5 14.167 3.333 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Development, testing & deployment</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M16.667 5L7.5 14.167 3.333 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Ongoing support & maintenance</span>
+                        </li>
+                    </ul>
+                    <button class="btn btn-primary">View Case Studies</button>
+                </div>
+                <div class="showcase-visual">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <div class="window-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="window-title">project.js</span>
+                        </div>
+                        <div class="code-content">
+                            <pre><code><span class="code-keyword">const</span> project = {
+  <span class="code-property">client</span>: <span class="code-string">'Your Business'</span>,
+  <span class="code-property">solution</span>: <span class="code-string">'Custom Web App'</span>,
+  <span class="code-property">tech</span>: [<span class="code-string">'React'</span>, <span class="code-string">'Node.js'</span>],
+  <span class="code-property">timeline</span>: <span class="code-string">'8 weeks'</span>,
+  <span class="code-function">launch</span>: () => {
+    <span class="code-keyword">return</span> <span class="code-string">'Success! 🚀'</span>;
+  }
+};
+
+<span class="code-comment">// Let's build something amazing</span></code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-badge">About Us</span>
+                    <h2>Your Digital Transformation Partner</h2>
+                    <p>We are a full-service digital consulting agency specializing in web development, mobile apps, and IT solutions. Our team of experienced developers, designers, and consultants work closely with clients to deliver tailored technology solutions that drive business growth.</p>
+                    <p>From startups to enterprises, we help organizations leverage technology to achieve their goals and stay ahead of the competition.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3 class="counter" data-target="200">0</h3>
+                            <p>Projects Delivered</p>
+                        </div>
+                        <div class="stat">
+                            <h3 class="counter" data-target="150">0</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat">
+                            <h3 class="counter" data-target="10">0</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100%</h3>
+                            <p>Client Satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Testimonials</span>
+                <h2>What Our Clients Say</h2>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"SaasMason delivered our e-commerce platform on time and exceeded expectations. Their team is professional and highly skilled."</p>
+                    <div class="author">
+                        <div class="author-avatar">JD</div>
+                        <div>
+                            <strong>John Doe</strong>
+                            <span>CEO, RetailCo</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"They built our custom CRM from scratch. The solution perfectly fits our workflow and has improved efficiency tremendously."</p>
+                    <div class="author">
+                        <div class="author-avatar">SM</div>
+                        <div>
+                            <strong>Sarah Miller</strong>
+                            <span>Operations Manager, LogisticsPro</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Outstanding web design and development. Our new website has increased leads by 150%. Highly recommend!"</p>
+                    <div class="author">
+                        <div class="author-avatar">MJ</div>
+                        <div>
+                            <strong>Michael Johnson</strong>
+                            <span>Marketing Director, GrowthHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Your Project?</h2>
+                <p>Let's discuss how we can help bring your vision to life</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary btn-large">Get a Quote</button>
+                    <button class="btn btn-glass btn-large">Schedule Consultation</button>
+                </div>
+                <p class="cta-note">Free consultation • No obligation quote</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-form-wrapper">
+                    <h3>Send us a message</h3>
+                    <form class="modern-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" required>
+                            <label for="name">Full Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required>
+                            <label for="email">Email Address</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="company" required>
+                            <label for="company">Company</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" required></textarea>
+                            <label for="message">Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info-wrapper">
+                    <div class="contact-card">
+                        <div class="contact-icon">📧</div>
+                        <h3>Email Us</h3>
+                        <p>hello@saasmason.com</p>
+                        <p>support@saasmason.com</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📱</div>
+                        <h3>Call Us</h3>
+                        <p>+1 (555) 123-4567</p>
+                        <p>Mon-Fri 9am-6pm PST</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Visit Us</h3>
+                        <p>123 Tech Street</p>
+                        <p>San Francisco, CA 94105</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">◆</span>
+                        <span>SaasMason</span>
+                    </div>
+                    <p>Your trusted partner for digital transformation</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Mobile Apps</a></li>
+                        <li><a href="#">IT Consulting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Portfolio</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SaasMason. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/particles.js"></script>
+    <script src="scripts/animations.js"></script>
+</body>
+</html>
